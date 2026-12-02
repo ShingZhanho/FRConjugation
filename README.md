@@ -1,8 +1,9 @@
 # FRConjugation
 
 French verb conjugation for Swift, C/C++, Kotlin, C#, Python, and
-TypeScript/JavaScript, using spelling rules learned from the Académie française catalogue. The shared binary covers
-6,358 entries (6,298 distinct infinitives), including homonyms, compound forms,
+TypeScript/JavaScript, using spelling rules learned from a manually corrected version of the
+Académie française SQLite catalogue. The shared binary covers
+7,676 entries (7,616 distinct infinitives), including homonyms, compound forms,
 spelling alternatives, participles, and gérondifs.
 
 ## Principles
@@ -60,9 +61,10 @@ own verification.
 
 ## Rules and data
 
-The [rule tools](rules/README.md) learn and compile the model from `verbs.db`,
-a release artifact of
+The [rule tools](rules/README.md) learn and compile the model from a manually
+corrected version of the SQLite database produced by
 [verbe-conjugaison-academie-francaise](https://github.com/ShingZhanho/verbe-conjugaison-academie-francaise).
+The database is not included in this repository.
 The [rule format](rules/FORMAT.md) documents the readable and binary encoding.
 
 Version 4.3.0 and earlier used a neural model; see the

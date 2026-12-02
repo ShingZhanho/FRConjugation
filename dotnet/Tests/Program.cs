@@ -15,7 +15,7 @@ static class Program {
         Conformance.Run(c);
         TypedParity.Run();
         const string slot = "voix_active_avoir|indicatif|present|1pm";
-        Equal(c.Entries.Count, 6358);
+        Equal(c.Entries.Count, 7676);
         Equal(c.Slots.Count, 820);
         Equal(c.HasVerb("ressortir"), true);
         Parallel.For(0, 100, _ => Equal(c.Form("manger", slot), "mangeons"));

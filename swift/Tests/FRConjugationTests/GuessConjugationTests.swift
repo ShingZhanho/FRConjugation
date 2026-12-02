@@ -5,7 +5,7 @@ import FRConjugation
 final class GuessConjugationTests: XCTestCase {
     func testUnknownAndArbitraryStringsKeepCatalogueLookupsUnchanged() throws {
         let c = try Conjugator()
-        for input in ["blorper", "bonjour", "télétravailler"] {
+        for input in ["blorper", "bonjour"] {
             XCTAssertFalse(c.hasVerb(input))
             let raw = try XCTUnwrap(
                 c.rawInferredConjugation(

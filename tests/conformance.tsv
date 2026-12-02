@@ -110,3 +110,21 @@ id	operation	mode	verb	selector	homonym	spelling	expected
 109	form	guess	\t FALLOIR \n	voix_active_avoir|indicatif|present|1sm	0	primary	\N
 110	form	guess	\t ENTRE-NUIRE \n	voix_prono|participe|present|-	0	primary	\N
 111	gerondif	guess	\t ENTRE-NUIRE \n	voix_prono|gerondif_present	0	primary	\N
+112	form	catalogue	vouvoyer	voix_prono|indicatif|present|1sm	0	primary	me vouvoie
+113	form	guess	vouvoyer	voix_prono|indicatif|futur_simple|1pm	0	primary	nous vouvoierons
+114	form	catalogue	vouvoyer	voix_prono|indicatif|passe_compose|3pf	0	primary	se sont vouvoyées
+115	form	catalogue	sourire	voix_prono|indicatif|passe_compose|3pf	0	primary	se sont souri
+116	form	catalogue	clamecer	voix_active_avoir|indicatif|present|1sm	0	primary	\N
+117	form	guess	clamecer	voix_active_avoir|indicatif|present|1sm	0	primary	\N
+118	form	catalogue	clamecer	voix_active_avoir|indicatif|futur_simple|1sm	0	primary	clamècerai
+119	form	catalogue	autoproclamer	voix_prono|indicatif|present|1sm	0	primary	m'autoproclame
+120	form	guess	autoproclamer	voix_active_avoir|indicatif|present|1sm	0	primary	\N
+121	form	catalogue	graffer	voix_active_avoir|indicatif|present|1pm	0	primary	graffons
+122	form	guess	galérer	voix_passive|indicatif|present|1sm	0	primary	\N
+123	form	guess	télétravailler	voix_prono|indicatif|present|1sm	0	primary	\N
+124	form	catalogue	déambuler	voix_prono|indicatif|present|1sm	0	primary	\N
+125	form	catalogue	boîter	voix_active_avoir|indicatif|present|1sm	0	primary	boîte
+126	form	catalogue	autofinancer	voix_active_avoir|indicatif|present|1pm	0	primary	autofinançons
+127	form	catalogue	repourvoir	voix_passive|indicatif|present|3pf	0	primary	sont repourvues
+128	form	catalogue	redire	voix_prono|indicatif|passe_compose|3pf	0	primary	se sont redites
+129	form	inferred	CRAPAÜTER	voix_active_avoir|indicatif|present|1sm	0	primary	crapaüte

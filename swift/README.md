@@ -1,7 +1,7 @@
 # FRConjugation for Swift
 
-French verb conjugation using bundled spelling rules learned from the Académie
-française catalogue. Query recorded forms, predict unknown verbs, and find shared
+French verb conjugation using bundled spelling rules learned from a manually
+corrected version of the Académie française SQLite catalogue. Query recorded forms, predict unknown verbs, and find shared
 spelling for highlighting. Conjugation works offline without a separate model download.
 
 Requires Swift 5.6 or later; supports macOS 10.15+ and iOS 13+.
@@ -347,7 +347,7 @@ fr.isHAspire("haïr")            // true
 fr.blocksElisionAndLiaison("ululer") // true; isHAspire("ululer") is false
 fr.is1990Reform("céder")
 fr.reformVariante("céder")
-fr.verbCount                    // 6298 (homonym groups counted once)
+fr.verbCount                    // 7616 (homonym groups counted once)
 fr.allVerbs                     // ["abaisser", "abandonner", ..., "zozoter"]
 
 fr.hasHomonyms("ressortir")     // true

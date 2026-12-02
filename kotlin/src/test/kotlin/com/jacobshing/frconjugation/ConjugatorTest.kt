@@ -8,7 +8,7 @@ class ConjugatorTest {
     @Test fun publicBehaviour() {
         val c = Conjugator()
         val slot = "voix_active_avoir|indicatif|present|1pm"
-        assertEquals(6358, c.entries.size)
+        assertEquals(7676, c.entries.size)
         assertEquals(820, c.slots.size)
         assertEquals(listOf(1, 2), c.homonymIndices("ressortir"))
         assertFailsWith<IllegalArgumentException> { c.form("manger", slot, homonymIndex = -1) }

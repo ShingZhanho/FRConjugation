@@ -8,6 +8,10 @@ under the 5.2.0 contract; other cases consolidate the existing per-language asse
 catalogue forms. These are regression/parity cases, not an independent linguistic
 audit or a replacement for the full-catalogue comparison.
 
+Raw-inference snapshots check cross-language agreement, including requests outside
+recorded catalogue coverage. Such outputs are not accepted conjugations and may
+change when the spelling rules are relearned.
+
 Each implementation reads the file with its own standard library. Kotlin/JUnit
 creates one parameterized test per row; Swift/XCTest and the C++/C# test programs and Python unittest subtests
 iterate rows and report the case ID on failure. Adding a row automatically adds

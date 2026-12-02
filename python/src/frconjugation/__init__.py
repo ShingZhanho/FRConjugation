@@ -2,7 +2,7 @@
 
 All verb queries trim Unicode whitespace, lowercase and NFC-normalize input.
 Inference accepts space, apostrophe, hyphen,
-1, 2, semicolon, underscore, a-z and âçèéêîïôûœ. Predictions can be unattested.
+1, 2, semicolon, underscore, a-z and âçèéêîïôûüœ. Predictions can be unattested.
 Only the bundled model is supported. Methods ending in _async run work off the
 event loop. Other calls are synchronous; immutable shared
 catalogue reads may run concurrently. Missing results are None; an empty common

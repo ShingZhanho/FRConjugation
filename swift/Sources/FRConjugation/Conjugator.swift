@@ -6,7 +6,7 @@ import Foundation
 /// async overloads dispatch work to a background queue without cancellation.
 /// All verb inputs are trimmed, lowercased and NFC-normalized before lookup.
 /// Its supported alphabet is space, apostrophe, hyphen, 1, 2, semicolon,
-/// underscore, a-z and âçèéêîïôûœ. Predictions may be grammatically unattested.
+/// underscore, a-z and âçèéêîïôûüœ. Predictions may be grammatically unattested.
 /// Only the bundled catalogue is supported.
 public final class Conjugator: @unchecked Sendable {
     private static let shared = Result { try Conjugator() }

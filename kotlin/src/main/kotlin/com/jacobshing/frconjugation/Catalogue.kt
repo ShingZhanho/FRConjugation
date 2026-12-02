@@ -166,7 +166,7 @@ internal class Catalogue {
         }
         val normalized = verbKey(input)
         if (normalized.isEmpty() ||
-            normalized.any { it !in " '-12;_abcdefghijklmnopqrstuvwxyzâçèéêîïôûœ" }
+            normalized.any { it !in " '-12;_abcdefghijklmnopqrstuvwxyzâçèéêîïôûüœ" }
         ) {
             return null
         }

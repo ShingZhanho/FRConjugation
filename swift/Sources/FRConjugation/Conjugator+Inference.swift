@@ -2,7 +2,7 @@ import Foundation
 
 extension Conjugator {
     // The input vocabulary matches the original Swift inference API.
-    private static let inferenceAlphabet = Set(" '-12;_abcdefghijklmnopqrstuvwxyzâçèéêîïôûœ")
+    private static let inferenceAlphabet = Set(" '-12;_abcdefghijklmnopqrstuvwxyzâçèéêîïôûüœ")
 
     func rawInferredForm(
         _ input: String, voice: Voice, mode: Mode, tense: Tense, person: Person?, homonymIndex: Int?

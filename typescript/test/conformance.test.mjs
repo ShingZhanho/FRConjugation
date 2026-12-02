@@ -39,7 +39,7 @@ test("worker lifecycle and detached state", async () => {
         assert.equal(await next.commonPrefix("manger"), "mang");
         const verbs = await next.getAllVerbs();
         verbs.length = 0;
-        assert.equal(await next.getVerbCount(), 6298);
+        assert.equal(await next.getVerbCount(), 7616);
     } finally {
         next.close();
     }

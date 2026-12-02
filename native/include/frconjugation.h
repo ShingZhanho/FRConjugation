@@ -14,7 +14,7 @@ extern "C" {
  * Exceptions never cross the C ABI. No custom catalogue loading is supported.
  * Pointer arguments must be non-NULL unless explicitly documented otherwise.
  * All verb inputs are trimmed, lowercased and NFC-normalized. Inference accepts
- * space, apostrophe, hyphen, 1, 2, semicolon, underscore, a-z and âçèéêîïôûœ.
+ * space, apostrophe, hyphen, 1, 2, semicolon, underscore, a-z and âçèéêîïôûüœ.
  */
 /** Opaque catalogue instance owned by the caller. */
 typedef struct frc_engine frc_engine;

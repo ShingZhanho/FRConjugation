@@ -61,9 +61,9 @@ class ConformanceTests(unittest.TestCase):
     def test_python_contract(self):
         c = Conjugator()
         slot = "voix_active_avoir|indicatif|present|1pm"
-        self.assertEqual(len(c.entries), 6358)
+        self.assertEqual(len(c.entries), 7676)
         self.assertEqual(len(c.slots), 820)
-        self.assertEqual(len(c.all_verbs), 6298)
+        self.assertEqual(len(c.all_verbs), 7616)
         self.assertEqual(c.homonym_indices("ressortir"), (1, 2))
         self.assertTrue(c.has_verb("ressortir"))
         for index in (0, -1, True, 1.5):

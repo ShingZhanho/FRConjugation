@@ -63,7 +63,7 @@ namespace ShingZhanho.FRConjugation {
     /// Null means missing. An empty prefix is a valid result.</summary>
     /// <remarks>Catalogue reads are synchronous. Inference accepts only the bundled alphabet after
     /// trimming, lowercasing and NFC normalization: space, apostrophe, hyphen, 1, 2, semicolon,
-    /// underscore, a-z and âçèéêîïôûœ. No custom catalogue can be supplied.
+    /// underscore, a-z and âçèéêîïôûüœ. No custom catalogue can be supplied.
     /// Initialization failures propagate from loading the embedded resource.</remarks>
     public sealed partial class Conjugator {
         private static readonly Lazy<Catalogue> Bundled = new Lazy<Catalogue>(() => { try { return new Catalogue(); } catch (Exception error) when (!(error is OutOfMemoryException)) { throw new ConjugationException("Failed to load bundled conjugation catalogue", error); } });

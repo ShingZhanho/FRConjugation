@@ -7,7 +7,7 @@ from importlib.resources import files
 from threading import Lock
 
 _MISSING = 0xFFFFFFFF
-_ALPHABET = frozenset(" '-12;_abcdefghijklmnopqrstuvwxyzâçèéêîïôûœ")
+_ALPHABET = frozenset(" '-12;_abcdefghijklmnopqrstuvwxyzâçèéêîïôûüœ")
 
 
 def nfc(value: str) -> str:

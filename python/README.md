@@ -1,7 +1,7 @@
 # FRConjugation for Python
 
-French verb conjugation using bundled spelling rules learned from the Académie
-française catalogue. Query recorded forms, predict unknown verbs, and find shared
+French verb conjugation using bundled spelling rules learned from a manually
+corrected version of the Académie française SQLite catalogue. Query recorded forms, predict unknown verbs, and find shared
 spelling for highlighting. Conjugation works offline without a separate model download.
 
 Requires Python 3.10 or later. No runtime dependencies.

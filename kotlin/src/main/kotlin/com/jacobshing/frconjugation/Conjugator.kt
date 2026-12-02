@@ -51,7 +51,7 @@ data class VerbEntry(
  * Slot labels use voice|mode|tense|person, with "-" for participles.
  * Null means missing. An empty prefix is a valid result.
  * All verb inputs are trimmed, lowercased and NFC-normalized. Inference permits space,
- * apostrophe, hyphen, 1, 2, semicolon, underscore, a-z and âçèéêîïôûœ.
+ * apostrophe, hyphen, 1, 2, semicolon, underscore, a-z and âçèéêîïôûüœ.
  * No custom catalogue can be supplied. Resource-loading failures propagate.
  * @constructor Creates a reader sharing the lazily loaded bundled catalogue.
  */

@@ -9,21 +9,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Download the catalogue
+      - name: Compile and verify the bundled rules
         run: |
-          curl --fail --location --retry 3 \
-            https://github.com/ShingZhanho/verbe-conjugaison-academie-francaise/releases/latest/download/verbs.db \
-            --output "$RUNNER_TEMP/verbs.db"
-
-      - name: Learn, compile and verify the rules
-        run: |
-          cd "$RUNNER_TEMP"
-          python3 "$GITHUB_WORKSPACE/rules/learn.py" verbs.db catalogue.rules
-          python3 "$GITHUB_WORKSPACE/rules/compile.py" catalogue.rules catalogue.fcr
-          python3 "$GITHUB_WORKSPACE/rules/oracle.py" verbs.db oracle.json
-          swiftc -O "$GITHUB_WORKSPACE/swift/Sources/FRConjugation/RuleFile.swift" \
-            "$GITHUB_WORKSPACE/rules/Verify.swift" -o verify-catalogue
-          ./verify-catalogue catalogue.fcr oracle.json
+          python3 rules/compile.py rules/catalogue.rules "$RUNNER_TEMP/catalogue.fcr"
+          cmp "$RUNNER_TEMP/catalogue.fcr" catalogue/catalogue.fcr
+          cp rules/catalogue.rules "$RUNNER_TEMP/catalogue.rules"
 
       - uses: actions/upload-artifact@v4
         with:

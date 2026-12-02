@@ -72,7 +72,7 @@ std::string verb_key(const std::string &value) {
 Text normalized_input(const std::string &value) {
     auto result = verb_key(value);
     auto scalars = unicode(result);
-    const auto alphabet = unicode(" '-12;_abcdefghijklmnopqrstuvwxyzâçèéêîïôûœ");
+    const auto alphabet = unicode(" '-12;_abcdefghijklmnopqrstuvwxyzâçèéêîïôûüœ");
     if (result.empty())
         return {};
     for (int32_t i = 0; i < scalars.length(); i = scalars.moveIndex32(i, 1))

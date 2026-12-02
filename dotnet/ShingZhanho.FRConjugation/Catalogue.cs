@@ -174,7 +174,7 @@ namespace ShingZhanho.FRConjugation {
                     return null;
             }
             string normalized = VerbKey(input);
-            const string alphabet = " '-12;_abcdefghijklmnopqrstuvwxyzâçèéêîïôûœ";
+            const string alphabet = " '-12;_abcdefghijklmnopqrstuvwxyzâçèéêîïôûüœ";
             if (normalized.Length == 0 || normalized.Any(c => alphabet.IndexOf(c) < 0))
                 return null;
             string inferredKey = Resolve(normalized, homonym);

@@ -146,7 +146,7 @@ export class Catalogue {
                 return null;
         }
         value = verbKey(value);
-        if (!value || /[^ '\-12;_abcdefghijklmnopqrstuvwxyzâçèéêîïôûœ]/u.test(value)) return null;
+        if (!value || /[^ '\-12;_abcdefghijklmnopqrstuvwxyzâçèéêîïôûüœ]/u.test(value)) return null;
         const key = this.resolve(value, homonym);
         const lemma = lemmaIndex(key)[0];
         for (const model of this.models(key)) {
