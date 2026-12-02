@@ -59,6 +59,6 @@ tasks.register<JavaExec>("conformanceDump") {
     args(layout.buildDirectory.file("conformance.bin").get().asFile.absolutePath)
 }
 
-tasks.withType<Jar>().configureEach {
+tasks.withType<AbstractArchiveTask>().configureEach {
     from("../LICENSE") { into("META-INF") }
 }
