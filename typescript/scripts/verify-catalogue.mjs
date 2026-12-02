@@ -41,6 +41,7 @@ for (const verb of [
     for (const slot of slots) emit(c.form(verb, slot, Prediction.Inferred));
 }
 const digest = hash.digest("hex");
-assert.equal(bytes, 61908621);
-assert.equal(digest, "e7e38425d7df37be2a458dc9615c62c4fd9dbda2d02de6e4d37bd7a000ed2026");
+// Reference stream independently reproduced with the Python reader, 2026-12-03.
+assert.equal(bytes, 73995237);
+assert.equal(digest, "edf5c59670aa55a80ad78b7c4b0405bbf25460975a8043cad957b12460c82143");
 console.log(`Full catalogue + inference stream matches: ${bytes} bytes, SHA-256 ${digest}`);

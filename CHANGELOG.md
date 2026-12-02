@@ -1,6 +1,6 @@
 # Changelog
 
-## v5.3.0 — 2026-12-02
+## v5.3.0 — 2026-12-03
 
 - Added 1,318 infinitives and pronominal coverage for 138 existing verbs; the catalogue now contains 7,616 distinct infinitives.
 - Relearned the rules from the manually corrected database. Newly catalogued verbs now use recorded coverage in guess APIs, including missing forms.
