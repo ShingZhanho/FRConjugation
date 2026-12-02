@@ -1,6 +1,6 @@
 {
     "name": "@jacobshing/frconjugation",
-    "version": "5.2.0",
+    "version": "5.2.1",
     "description": "French conjugation with bundled spelling rules, for browsers and Node.js",
     "type": "module",
     "exports": {
@@ -39,5 +39,6 @@
     "publishConfig": {
         "access": "public",
         "registry": "https://registry.npmjs.org/"
-    }
+    },
+    "license": "MIT"
 }

@@ -70,4 +70,4 @@ Version 4.3.0 and earlier used a neural model; see the
 
 ## Licence
 
-This project is provided as-is for personal and educational use.
+Licensed under the [MIT License](LICENSE).

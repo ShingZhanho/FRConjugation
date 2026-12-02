@@ -7,7 +7,8 @@
     <WarningsAsErrors>$(WarningsAsErrors);CS1591</WarningsAsErrors>
     <PackageId>ShingZhanho.FRConjugation</PackageId>
     <RootNamespace>ShingZhanho.FRConjugation</RootNamespace>
-    <Version>5.2.0</Version>
+    <Version>5.2.1</Version>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <Authors>ShingZhanho</Authors>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/ShingZhanho/FRConjugation</RepositoryUrl>
@@ -16,6 +17,7 @@
     <Description>French conjugation using a bundled catalogue of spelling rules.</Description>
   </PropertyGroup>
   <ItemGroup>
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
     <None Include="../README.md" Pack="true" PackagePath="/" />
     <EmbeddedResource Include="../../catalogue/catalogue.fcr" LogicalName="ShingZhanho.FRConjugation.catalogue.fcr" />
   </ItemGroup>

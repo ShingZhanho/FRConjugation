@@ -121,4 +121,4 @@ and [npm scripts](https://github.com/ShingZhanho/FRConjugation/blob/main/typescr
 
 See the [source and build instructions](https://github.com/ShingZhanho/FRConjugation#build-and-use) for development,
 or [report an issue](https://github.com/ShingZhanho/FRConjugation/issues).
-Provided as-is for [personal and educational use](https://github.com/ShingZhanho/FRConjugation#licence).
+Licensed under the [MIT License](https://github.com/ShingZhanho/FRConjugation/blob/main/LICENSE).

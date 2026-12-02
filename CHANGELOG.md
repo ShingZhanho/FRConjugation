@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
+## v5.2.1 — 2026-12-02
 
-- All verb-taking APIs trim surrounding Unicode whitespace, lowercase input, and normalize Unicode before catalogue lookup, metadata queries, homonym resolution, and inference. Capitalized or padded known verbs now preserve catalogue gaps when guessing.
+- All verb-taking APIs now trim surrounding Unicode whitespace, lowercase input, and normalize Unicode before lookup and inference.
+- Added the MIT licence.
 
 ## v5.2.0 — 2026-11-24
 

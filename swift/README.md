@@ -15,7 +15,7 @@ dependency and add the **FRConjugation** library to your app target.
 For Swift Package Manager, add this entry to your package's `dependencies`:
 
 ```swift
-.package(url: "https://github.com/ShingZhanho/FRConjugation.git", from: "5.2.0")
+.package(url: "https://github.com/ShingZhanho/FRConjugation.git", from: "5.2.1")
 ```
 
 Then add the product to the consuming target's `dependencies`:
@@ -370,4 +370,4 @@ Each `Person` case has a `.pronoun` property (`"je"`, `"tu"`, `"il"`, ...) and a
 
 See the [source and build instructions](https://github.com/ShingZhanho/FRConjugation#build-and-use) for development,
 or [report an issue](https://github.com/ShingZhanho/FRConjugation/issues).
-Provided as-is for [personal and educational use](https://github.com/ShingZhanho/FRConjugation#licence).
+Licensed under the [MIT License](https://github.com/ShingZhanho/FRConjugation/blob/main/LICENSE).

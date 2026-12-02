@@ -4,7 +4,7 @@ plugins {
     id("com.vanniktech.maven.publish") version "0.37.0"
 }
 group = "com.jacobshing"
-version = "5.2.0"
+version = "5.2.1"
 repositories { mavenCentral() }
 java {
     sourceCompatibility = JavaVersion.VERSION_1_8
@@ -33,8 +33,8 @@ mavenPublishing {
         url.set("https://github.com/ShingZhanho/FRConjugation")
         licenses {
             license {
-                name.set("Personal and educational use")
-                url.set("https://github.com/ShingZhanho/FRConjugation#licence")
+                name.set("MIT License")
+                url.set("https://opensource.org/license/mit")
                 distribution.set("repo")
             }
         }
@@ -57,4 +57,8 @@ tasks.register<JavaExec>("conformanceDump") {
     classpath = sourceSets.test.get().runtimeClasspath
     mainClass.set("com.jacobshing.frconjugation.Conformance")
     args(layout.buildDirectory.file("conformance.bin").get().asFile.absolutePath)
+}
+
+tasks.withType<Jar>().configureEach {
+    from("../LICENSE") { into("META-INF") }
 }

@@ -71,6 +71,7 @@ jobs:
           make -C native test
           make -C native install DESTDIR="$RUNNER_TEMP/native-package" PREFIX=/
           cp native/README.md "$RUNNER_TEMP/native-package/README.md"
+          cp LICENSE "$RUNNER_TEMP/native-package/LICENSE"
           mkdir -p artifacts
           tar -czf "artifacts/FRConjugation-native-${RUNNER_OS}-${RUNNER_ARCH}.tar.gz" -C "$RUNNER_TEMP/native-package" .
       - uses: actions/upload-artifact@v4
