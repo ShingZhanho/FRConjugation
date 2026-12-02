@@ -15,7 +15,7 @@ dependency and add the **FRConjugation** library to your app target.
 For Swift Package Manager, add this entry to your package's `dependencies`:
 
 ```swift
-.package(url: "https://github.com/ShingZhanho/FRConjugation.git", from: "5.2.1")
+.package(url: "https://github.com/ShingZhanho/FRConjugation.git", from: "5.3.0")
 ```
 
 Then add the product to the consuming target's `dependencies`:

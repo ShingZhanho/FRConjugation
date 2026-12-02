@@ -16,7 +16,7 @@ repositories {
 }
 
 dependencies {
-    implementation("com.jacobshing:frconjugation:5.2.1")
+    implementation("com.jacobshing:frconjugation:5.3.0")
 }
 ```
 

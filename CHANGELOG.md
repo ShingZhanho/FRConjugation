@@ -1,5 +1,11 @@
 # Changelog
 
+## v5.3.0 — 2026-12-02
+
+- Added 1,318 infinitives and pronominal coverage for 138 existing verbs; the catalogue now contains 7,616 distinct infinitives.
+- Relearned the rules from the manually corrected database. Newly catalogued verbs now use recorded coverage in guess APIs, including missing forms.
+- Added ü to accepted inference characters across all languages.
+
 ## v5.2.1 — 2026-12-02
 
 - All verb-taking APIs now trim surrounding Unicode whitespace, lowercase input, and normalize Unicode before lookup and inference.

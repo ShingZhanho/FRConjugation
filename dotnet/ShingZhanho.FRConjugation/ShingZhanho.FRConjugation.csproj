@@ -7,7 +7,7 @@
     <WarningsAsErrors>$(WarningsAsErrors);CS1591</WarningsAsErrors>
     <PackageId>ShingZhanho.FRConjugation</PackageId>
     <RootNamespace>ShingZhanho.FRConjugation</RootNamespace>
-    <Version>5.2.1</Version>
+    <Version>5.3.0</Version>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <Authors>ShingZhanho</Authors>
     <PackageReadmeFile>README.md</PackageReadmeFile>
