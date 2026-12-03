@@ -8,9 +8,10 @@ To recompile the checked-in rules, run this from the repository root.
 python3 rules/compile.py rules/catalogue.rules catalogue/catalogue.fcr
 ```
 
-To learn the rules again, supply the manually corrected SQLite database used by
-this project. The database is a local build input and is not included in the
-repository; the unmodified upstream release will produce different rules.
+To learn the rules again, download the matching release’s manually corrected
+`verbs.db.xz` and verify its checksums using the
+[reproduction instructions](../README.md#reproduce-the-binary). The database is
+not stored in Git; the unmodified upstream release will produce different rules.
 
 ```sh
 db=/path/to/corrected/verbs.db

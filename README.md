@@ -64,8 +64,36 @@ own verification.
 The [rule tools](rules/README.md) learn and compile the model from a manually
 corrected version of the SQLite database produced by
 [verbe-conjugaison-academie-francaise](https://github.com/ShingZhanho/verbe-conjugaison-academie-francaise).
-The database is not included in this repository.
+The corrected database is distributed as `verbs.db.xz` with the matching
+[release](https://github.com/ShingZhanho/FRConjugation/releases/tag/v5.3.0),
+alongside SHA-256 checksums; it is not stored in Git.
 The [rule format](rules/FORMAT.md) documents the readable and binary encoding.
+
+### Reproduce the binary
+
+For v5.3.0, use Python 3, `curl`, `xz`, and `shasum` (macOS/Linux). The
+following commands download the exact database, verify both its compressed and
+uncompressed checksums, and reproduce the readable rules and binary:
+
+```sh
+git clone --branch v5.3.0 --depth 1 https://github.com/ShingZhanho/FRConjugation.git FRConjugation-5.3.0
+cd FRConjugation-5.3.0
+mkdir -p .build/reproduce
+release=https://github.com/ShingZhanho/FRConjugation/releases/download/v5.3.0
+for file in verbs.db.xz verbs.db.SHA256SUMS; do
+    curl --fail --location "$release/$file" --output ".build/reproduce/$file"
+done
+xz --decompress --keep .build/reproduce/verbs.db.xz
+(cd .build/reproduce && shasum -a 256 -c verbs.db.SHA256SUMS)
+python3 rules/learn.py .build/reproduce/verbs.db .build/reproduce/catalogue.rules
+python3 rules/compile.py .build/reproduce/catalogue.rules .build/reproduce/catalogue.fcr
+cmp .build/reproduce/catalogue.rules rules/catalogue.rules
+cmp .build/reproduce/catalogue.fcr catalogue/catalogue.fcr
+```
+
+Both `cmp` commands succeed without output when the files are byte-for-byte
+identical. Verified with Python 3.15.2 on 2026-12-03. The [rule tools guide](rules/README.md) also describes full-catalogue
+verification against SQLite.
 
 Version 4.3.0 and earlier used a neural model; see the
 [v4.3.0 source](https://github.com/ShingZhanho/FRConjugation/tree/5707eac18bcc748d911ca9f7375317ed563bc6ae).
